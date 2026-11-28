@@ -30,21 +30,28 @@
   .page { max-width: 900px; margin: 0 auto; padding: 72px 32px 80px; }
 
   /* intro */
-  .intro { display: flex; gap: 44px; align-items: flex-start; }
-  .intro img {
-    width: 230px;
-    flex-shrink: 0;
+  .intro { display: flex; gap: 44px; align-items: stretch; }
+  .intro .photo { width: 230px; flex-shrink: 0; position: relative; }
+  .intro .photo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
     border-radius: 2px;
+    display: block;
   }
   .intro h1 {
     font-family: 'Source Serif 4', Georgia, serif;
     font-weight: 400;
     font-size: 38px;
-    line-height: 1.15;
+    line-height: 1;
     color: var(--accent);
-    margin: 0 0 18px;
+    margin: -2px 0 18px;
   }
   .intro p { margin-bottom: 12px; }
+  .intro p:last-child { margin-bottom: 0; }
 
   /* papers */
   section { margin-top: 52px; }
@@ -85,7 +92,8 @@
   @media (max-width: 760px) {
     body { font-size: 16px; }
     .intro { flex-direction: column; gap: 28px; }
-    .intro img { width: 200px; }
+    .intro .photo { width: 200px; }
+    .intro .photo img { position: static; height: auto; }
     .intro h1 { font-size: 32px; }
     .page { padding: 40px 22px 60px; }
   }
@@ -97,7 +105,7 @@
 <main class="page">
 
   <div class="intro">
-    <img src="Riza.JPG" alt="Riza Saireke">
+    <div class="photo"><img src="Riza.JPG" alt="Riza Saireke"></div>
     <div>
       <h1>Riza Saireke</h1>
       <p>
@@ -154,44 +162,3 @@
       <div class="meta">Presented by Jacob French at Arizona State University and the University of Rochester, 2026</div>
       <details>
         <summary>Summary</summary>
-        <p>
-          We show that short-term exposure to pollution slows on-the-job learning:
-          streamers exposed to worse air in their first ten sessions diverge onto
-          flatter learning curves, losing 5.0&ndash;5.8 log points of revenue growth.
-        </p>
-      </details>
-    </div>
-
-    <div class="paper">
-      <div class="title">The Economic Roots of Hate</div>
-      <div>with Jacob French</div>
-      <details>
-        <summary>Summary</summary>
-        <p>
-          We find that counties exposed earlier to <em>The Birth of a Nation</em>, a 1915
-          film that fueled widespread racial hatred, had higher average firm wealth,
-          especially among Northern manufacturing firms.
-        </p>
-      </details>
-    </div>
-
-    <div class="paper">
-      <div class="title">Occupational Selection and the Gender Pay Gap: Evidence from TikTok Livestreaming in China</div>
-      <div class="meta">Writing sample</div>
-      <details>
-        <summary>Summary</summary>
-        <p>
-          Women make up 61.6% of livestream creators in China but generate only 45.7%
-          of sales. Using a Roy model, I show that wider gender wage gaps in traditional
-          jobs can draw less-skilled women into livestreaming, lowering average earnings
-          among female streamers even when women and men share the same skill
-          distribution.
-        </p>
-      </details>
-    </div>
-  </section>
-
-</main>
-
-</body>
-</html>
