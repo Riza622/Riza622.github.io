@@ -18,8 +18,8 @@
 
   body {
     font-family: 'Source Sans 3', -apple-system, 'Helvetica Neue', Arial, sans-serif;
-    font-size: 18px;
-    line-height: 1.6;
+    font-size: 16px;
+    line-height: 1.65;
     color: var(--ink);
     background: #fff;
   }
@@ -27,53 +27,53 @@
   a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
   a:hover { text-decoration-thickness: 2px; }
 
-  .page { max-width: 980px; margin: 0 auto; padding: 0 32px 80px; }
+  .page { max-width: 900px; margin: 0 auto; padding: 0 32px 80px; }
 
   /* top bar */
   header.top {
     border-bottom: 1px solid var(--rule);
-    padding: 22px 0;
-    margin-bottom: 56px;
+    padding: 18px 0;
+    margin-bottom: 48px;
   }
   header.top .page { padding-bottom: 0; }
   header.top span {
     font-family: 'Source Serif 4', Georgia, serif;
-    font-size: 22px;
+    font-size: 19px;
     letter-spacing: 0.2px;
   }
 
   /* intro */
-  .intro { display: flex; gap: 56px; align-items: flex-start; }
+  .intro { display: flex; gap: 44px; align-items: flex-start; }
   .intro img {
-    width: 280px;
+    width: 230px;
     flex-shrink: 0;
     border-radius: 2px;
   }
   .intro h1 {
     font-family: 'Source Serif 4', Georgia, serif;
     font-weight: 400;
-    font-size: 52px;
-    line-height: 1.1;
+    font-size: 38px;
+    line-height: 1.15;
     color: var(--accent);
-    margin: 8px 0 24px;
+    margin: 0 0 18px;
   }
-  .intro p { margin-bottom: 16px; }
+  .intro p { margin-bottom: 12px; }
 
   /* papers */
-  section { margin-top: 64px; }
+  section { margin-top: 52px; }
   section h2 {
     font-family: 'Source Serif 4', Georgia, serif;
     font-weight: 400;
-    font-size: 32px;
+    font-size: 26px;
     color: var(--accent);
-    margin-bottom: 20px;
+    margin-bottom: 16px;
   }
-  .paper { margin: 0 0 26px 22px; position: relative; }
+  .paper { margin: 0 0 20px 20px; position: relative; }
   .paper::before {
     content: "";
     position: absolute;
-    left: -20px; top: 11px;
-    width: 7px; height: 7px;
+    left: -18px; top: 10px;
+    width: 6px; height: 6px;
     background: var(--ink);
   }
   .paper .title { font-weight: 600; }
@@ -82,7 +82,7 @@
   .paper summary {
     cursor: pointer;
     color: var(--accent);
-    font-size: 16px;
+    font-size: 15px;
     list-style: none;
   }
   .paper summary::-webkit-details-marker { display: none; }
@@ -90,16 +90,16 @@
   .paper details[open] summary::before { content: "▾ "; }
   .paper details p {
     margin-top: 8px;
-    font-size: 16.5px;
+    font-size: 15.5px;
     line-height: 1.6;
     max-width: 760px;
   }
 
   @media (max-width: 760px) {
-    body { font-size: 17px; }
+    body { font-size: 16px; }
     .intro { flex-direction: column; gap: 28px; }
-    .intro img { width: 220px; }
-    .intro h1 { font-size: 40px; }
+    .intro img { width: 200px; }
+    .intro h1 { font-size: 32px; }
     .page { padding: 0 22px 60px; }
   }
 </style>
@@ -116,3 +116,99 @@
   <div class="intro">
     <img src="Riza.JPG" alt="Riza Saireke">
     <div>
+      <h1>Riza Saireke</h1>
+      <p>
+        Hi there! I am a predoctoral researcher at NYU Stern School of Business, working with
+        Petra Moser and Jacob French. I study applied microeconomics, labor economics,
+        political economy, and economic history, with a focus on how family background
+        and structural barriers shape social mobility.
+      </p>
+      <p>
+        I received a Master of Computational Social Science from UC Berkeley and a
+        Bachelor of Economics from Tsinghua University.
+      </p>
+      <p>
+        In my free time, I enjoy dancing, running, and reading.
+      </p>
+      <p>
+        Here is my <a href="CV_Riza_Saireke.pdf">CV</a>. I can be reached at
+        <a href="mailto:rs10137@nyu.edu">rs10137@nyu.edu</a>.
+      </p>
+    </div>
+  </div>
+
+  <section>
+    <h2>Working Papers</h2>
+
+    <div class="paper">
+      <div class="title">Who Becomes a Star? Socioeconomic Origins and Peer Recognition in Science</div>
+      <div>with Anna Airoldi and Petra Moser</div>
+      <div class="meta">Submitted to the American Economic Review, Nov 2026</div>
+      <details>
+        <summary>Abstract</summary>
+        <p>
+          We investigate the connection between socioeconomic status (SES) and peer
+          recognition by linking stars and other scientists with their childhood census
+          records, publications, degrees and other measures of achievement. Boys from
+          high-SES families have 2.5 times the odds of becoming scientists. Among
+          scientists, high SES is associated with 35% higher odds of peer recognition;
+          controlling for publications and citations leaves this premium at 33%.
+          Scientists with elite degrees have significantly higher odds of recognition,
+          even controlling for achievement. Controlling for exposure to star alumni at
+          the same university reverses the premium for elite graduate but not
+          undergraduate degrees.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <h2>Work in Progress</h2>
+
+    <div class="paper">
+      <div class="title">We Are Live and Learning: Air Pollution and Skill Formation in E-commerce Livestreaming</div>
+      <div>with Jacob French, Ruofei Lee, and Taoxiong Liu</div>
+      <div class="meta">Presented by Jacob French at Arizona State University and the University of Rochester, 2026</div>
+      <details>
+        <summary>Summary</summary>
+        <p>
+          We show that short-term exposure to pollution slows on-the-job learning:
+          streamers exposed to worse air in their first ten sessions diverge onto
+          flatter learning curves, losing 5.0&ndash;5.8 log points of revenue growth.
+        </p>
+      </details>
+    </div>
+
+    <div class="paper">
+      <div class="title">The Economic Roots of Hate</div>
+      <div>with Jacob French</div>
+      <details>
+        <summary>Summary</summary>
+        <p>
+          We find that counties exposed earlier to <em>The Birth of a Nation</em>, a 1915
+          film that fueled widespread racial hatred, had higher average firm wealth,
+          especially among Northern manufacturing firms.
+        </p>
+      </details>
+    </div>
+
+    <div class="paper">
+      <div class="title">Occupational Selection and the Gender Pay Gap: Evidence from TikTok Livestreaming in China</div>
+      <div class="meta">Writing sample</div>
+      <details>
+        <summary>Summary</summary>
+        <p>
+          Women make up 61.6% of livestream creators in China but generate only 45.7%
+          of sales. Using a Roy model, I show that wider gender wage gaps in traditional
+          jobs can draw less-skilled women into livestreaming, lowering average earnings
+          among female streamers even when women and men share the same skill
+          distribution.
+        </p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+</body>
+</html>
