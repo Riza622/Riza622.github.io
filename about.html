@@ -2,294 +2,213 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>About | Riza Serik</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-
+<title>Riza Saireke</title>
+<meta name="description" content="Riza Saireke, predoctoral researcher at NYU Stern. Applied microeconomics, labor economics, political economy, and economic history.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <style>
+  :root {
+    --ink: #1b1b1b;
+    --muted: #6b5e57;      /* warm taupe, same as the CV */
+    --accent: #8b1515;     /* dark red, same as the CV */
+    --rule: #e6e2df;
+  }
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
+  * { margin: 0; padding: 0; box-sizing: border-box; }
 
-body{
-font-family:'Inter',sans-serif;
-background:#ffffff;
-color:#111;
-line-height:1.6;
-}
+  body {
+    font-family: 'Source Sans 3', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--ink);
+    background: #fff;
+  }
 
-/* NAVBAR */
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
 
-nav{
-background:#ffffff;
-padding:18px 40px;
-display:flex;
-justify-content:center;
-gap:40px;
-position:sticky;
-top:0;
-z-index:1000;
-border-bottom:1px solid #eee;
-}
+  .page { max-width: 980px; margin: 0 auto; padding: 0 32px 80px; }
 
-nav a{
-text-decoration:none;
-font-weight:600;
-color:#222;
-font-size:16px;
-}
+  /* top bar */
+  header.top {
+    border-bottom: 1px solid var(--rule);
+    padding: 22px 0;
+    margin-bottom: 56px;
+  }
+  header.top .page { padding-bottom: 0; }
+  header.top span {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 22px;
+    letter-spacing: 0.2px;
+  }
 
-/* HERO SECTION */
+  /* intro */
+  .intro { display: flex; gap: 56px; align-items: flex-start; }
+  .intro img {
+    width: 280px;
+    flex-shrink: 0;
+    border-radius: 2px;
+  }
+  .intro h1 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 1.1;
+    color: var(--accent);
+    margin: 8px 0 24px;
+  }
+  .intro p { margin-bottom: 16px; }
 
-.container{
-min-height:calc(100vh - 70px);
-display:flex;
-justify-content:center;
-align-items:center;
-gap:40px;
-padding:110px 80px;
-flex-wrap:wrap;
-background:url("view.JPG") center / cover no-repeat;
-position:relative;
-}
+  /* papers */
+  section { margin-top: 64px; }
+  section h2 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-weight: 400;
+    font-size: 32px;
+    color: var(--accent);
+    margin-bottom: 20px;
+  }
+  .paper { margin: 0 0 26px 22px; position: relative; }
+  .paper::before {
+    content: "";
+    position: absolute;
+    left: -20px; top: 11px;
+    width: 7px; height: 7px;
+    background: var(--ink);
+  }
+  .paper .title { font-weight: 600; }
+  .paper .meta { color: var(--muted); font-style: italic; }
+  .paper details { margin-top: 4px; }
+  .paper summary {
+    cursor: pointer;
+    color: var(--accent);
+    font-size: 16px;
+    list-style: none;
+  }
+  .paper summary::-webkit-details-marker { display: none; }
+  .paper summary::before { content: "▸ "; }
+  .paper details[open] summary::before { content: "▾ "; }
+  .paper details p {
+    margin-top: 8px;
+    font-size: 16.5px;
+    line-height: 1.6;
+    max-width: 760px;
+  }
 
-/* dark overlay */
-
-.container::before{
-content:"";
-position:absolute;
-inset:0;
-background:rgba(0,0,0,0.35);
-}
-
-/* PHOTO */
-
-.photo{
-position:relative;
-z-index:2;
-}
-
-.photo img{
-max-width:260px;
-border-radius:12px;
-box-shadow:0 10px 30px rgba(0,0,0,.35);
-}
-
-/* TEXT */
-
-.text{
-max-width:520px;
-color:#fff;
-position:relative;
-z-index:2;
-}
-
-.text p:first-child{
-letter-spacing:2px;
-font-size:14px;
-color:#f2d6d3;
-margin-bottom:12px;
-font-weight:600;
-}
-
-.text h2{
-font-size:44px;
-font-weight:800;
-margin-bottom:18px;
-}
-
-.text p.bio{
-font-size:16px;
-color:#f5f5f5;
-margin-bottom:20px;
-line-height:1.7;
-}
-
-.text a{
-color:#fff;
-font-weight:600;
-text-decoration:underline;
-}
-
-/* ICONS */
-
-.icons{
-display:flex;
-gap:14px;
-margin-top:10px;
-}
-
-.icons a{
-width:46px;
-height:46px;
-border:2px solid #fff;
-display:flex;
-align-items:center;
-justify-content:center;
-transition:all .25s ease;
-}
-
-.icons svg{
-width:20px;
-height:20px;
-fill:#fff;
-}
-
-.icons a:hover{
-background:#fff;
-}
-
-.icons a:hover svg{
-fill:#111;
-}
-
-/* SUMMARY SECTION */
-
-.summary{
-background:#ffffff;
-padding:80px;
-border-top:1px solid #eee;
-}
-
-.summary h3{
-font-size:22px;
-margin-bottom:15px;
-font-weight:600;
-}
-
-.summary ul{
-list-style:none;
-font-size:16px;
-line-height:1.7;
-color:#444;
-margin-bottom:40px;
-}
-
-.summary li{
-margin-bottom:18px;
-}
-
-.company{
-font-weight:700;
-}
-
-.role{
-font-size:15px;
-color:#555;
-}
-
-/* MOBILE */
-
-@media (max-width:900px){
-
-.container{
-flex-direction:column;
-text-align:center;
-padding:80px 30px;
-}
-
-.text{
-max-width:100%;
-margin-top:30px;
-}
-
-.icons{
-justify-content:center;
-}
-
-}
-
+  @media (max-width: 760px) {
+    body { font-size: 17px; }
+    .intro { flex-direction: column; gap: 28px; }
+    .intro img { width: 220px; }
+    .intro h1 { font-size: 40px; }
+    .page { padding: 0 22px 60px; }
+  }
 </style>
 </head>
 
 <body>
 
-<nav>
-<a href="about.html">About</a>
-<a href="work.html">Research</a>
-</nav>
+<header class="top">
+  <div class="page"><span>Riza Saireke</span></div>
+</header>
 
-<div class="container">
+<main class="page">
 
-<!-- PHOTO LEFT -->
+  <div class="intro">
+    <img src="Riza.JPG" alt="Riza Saireke">
+    <div>
+      <h1>Riza Saireke</h1>
+      <p>
+        I am a predoctoral researcher at NYU Stern School of Business, working with
+        Petra Moser and Jacob French. I study applied microeconomics, labor economics,
+        political economy, and economic history, with a focus on how family background
+        and structural barriers shape social mobility.
+      </p>
+      <p>
+        I received a Master of Computational Social Science from UC Berkeley and a
+        Bachelor of Economics from Tsinghua University.
+      </p>
+      <p>
+        In my free time, I enjoy dancing, running, and reading.
+      </p>
+      <p>
+        Here is my <a href="CV_Riza_Saireke.pdf">CV</a>. I can be reached at
+        <a href="mailto:ryzsrk@outlook.com">ryzsrk@outlook.com</a>.
+      </p>
+    </div>
+  </div>
 
-<div class="photo">
-<img src="Riza.JPG" alt="Riza Serik">
-</div>
+  <section>
+    <h2>Working Papers</h2>
 
-<!-- TEXT RIGHT -->
+    <div class="paper">
+      <div class="title">Who Becomes a Star? Socioeconomic Origins and Peer Recognition in Science</div>
+      <div>with Anna Airoldi and Petra Moser</div>
+      <div class="meta">Submitted to the American Economic Review, Nov 2026</div>
+      <details>
+        <summary>Abstract</summary>
+        <p>
+          We investigate the connection between socioeconomic status (SES) and peer
+          recognition by linking stars and other scientists with their childhood census
+          records, publications, degrees and other measures of achievement. Boys from
+          high-SES families have 2.5 times the odds of becoming scientists. Among
+          scientists, high SES is associated with 35% higher odds of peer recognition;
+          controlling for publications and citations leaves this premium at 33%.
+          Scientists with elite degrees have significantly higher odds of recognition,
+          even controlling for achievement. Controlling for exposure to star alumni at
+          the same university reverses the premium for elite graduate but not
+          undergraduate degrees.
+        </p>
+      </details>
+    </div>
+  </section>
 
-<div class="text">
+  <section>
+    <h2>Work in Progress</h2>
 
-<p>HELLO, I AM</p>
+    <div class="paper">
+      <div class="title">We Are Live and Learning: Air Pollution and Skill Formation in E-commerce Livestreaming</div>
+      <div>with Jacob French, Ruofei Lee, and Taoxiong Liu</div>
+      <div class="meta">Presented by Jacob French at Arizona State University and the University of Rochester, 2026</div>
+      <details>
+        <summary>Summary</summary>
+        <p>
+          We show that short-term exposure to pollution slows on-the-job learning:
+          streamers exposed to worse air in their first ten sessions diverge onto
+          flatter learning curves, losing 5.0&ndash;5.8 log points of revenue growth.
+        </p>
+      </details>
+    </div>
 
-<h2>Riza Serik</h2>
+    <div class="paper">
+      <div class="title">The Economic Roots of Hate</div>
+      <div>with Jacob French</div>
+      <details>
+        <summary>Summary</summary>
+        <p>
+          We find that counties exposed earlier to <em>The Birth of a Nation</em>, a 1915
+          film that fueled widespread racial hatred, had higher average firm wealth,
+          especially among Northern manufacturing firms.
+        </p>
+      </details>
+    </div>
 
-<p class="bio">
-I am a predoc at NYU Stern School of Business. My research focuses on applied microeconomics.
-You can find more details about my work <a href="work.html">here</a>.
-</p>
+    <div class="paper">
+      <div class="title">Occupational Selection and the Gender Pay Gap: Evidence from TikTok Livestreaming in China</div>
+      <div class="meta">Writing sample</div>
+      <details>
+        <summary>Summary</summary>
+        <p>
+          Women make up 61.6% of livestream creators in China but generate only 45.7%
+          of sales. Using a Roy model, I show that wider gender wage gaps in traditional
+          jobs can draw less-skilled women into livestreaming, lowering average earnings
+          among female streamers even when women and men share the same skill
+          distribution.
+        </p>
+      </details>
+    </div>
+  </section>
 
-<p class="bio">
-In my free time, I enjoy working out, dancing, and reading. Please feel free to reach out!
-</p>
-
-<div class="icons">
-
-<a href="mailto:ryzsrk@outlook.com">
-<svg viewBox="0 0 24 24">
-<path d="M2 4h20v16H2z M4 6l8 5 8-5"/>
-</svg>
-</a>
-
-<a href="https://www.linkedin.com/in/riza-serik-/" target="_blank">
-<svg viewBox="0 0 24 24">
-<path d="M4 3a2 2 0 100 4 2 2 0 000-4zm0 6h4v12H4zm6 0h4v2c.6-1 2-2 4-2 4 0 5 3 5 7v7h-4v-6c0-2 0-4-3-4s-3 2-3 4v6h-4z"/>
-</svg>
-</a>
-
-<a href="https://x.com/RSaireke6471" target="_blank">
-<svg viewBox="0 0 24 24">
-<path d="M3 3h4l5 7 6-7h4l-8 9 8 9h-4l-6-7-5 7H3l8-9z"/>
-</svg>
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="summary">
-
-<h3>Employment</h3>
-
-<ul>
-<li>
-<div class="company">NYU Stern School of Business</div>
-<div class="role">Junior Research Scientist (Predoc)</div>
-</li>
-</ul>
-
-<h3>Education</h3>
-
-<ul>
-<li>
-<div class="company">University of California, Berkeley</div>
-<div class="role">M.S. in Computational Social Science</div>
-</li>
-
-<li>
-<div class="company">Tsinghua University</div>
-<div class="role">B.A. in Economics</div>
-</li>
-</ul>
-
-</div>
+</main>
 
 </body>
 </html>
